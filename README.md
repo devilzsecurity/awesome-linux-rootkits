@@ -47,6 +47,10 @@ Additional functions:
 
 - https://github.com/chokepoint/jynxkit
 
+  
+  BlodyX is a LD_PRELOAD userland rootkit which also have anti debug
+- https://github.com/devilzsecurity/BlodyX
+
   JynxKit is an LD_PRELOAD userland rootkit for Linux systems with reverse connection SSL backdoor
 
 - https://github.com/NexusBots/Umbreon-Rootkit
